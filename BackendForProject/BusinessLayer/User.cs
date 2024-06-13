@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Text.RegularExpressions;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -12,6 +13,14 @@ namespace BackendForProject.BusinessLayer
         internal string email;
         internal string username;
         internal bool isLoggedIn;
+
+        internal User(string email, string username, string password)
+        {
+            this.Password = password;
+            this.Email = email;
+            this.Username = username;
+            this.IsLoggedIn = true;
+        }
         internal string Email
         {
             get => email;
@@ -19,8 +28,8 @@ namespace BackendForProject.BusinessLayer
             {
                 if (value == null)
                 {
-                    throw new ArgumentNullException("value");
-                }
+                    throw new ArgumentNullException("value");               
+                }                
                 email = value;
             }
         }
@@ -44,18 +53,26 @@ namespace BackendForProject.BusinessLayer
             {
                 if (value == null)
                 {
-                    throw new ArgumentNullException("value");
+                    throw new ArgumentNullException("password is null");
+                }
+                if (value.Length < 6 || value.Length > 20)
+                {
+                    throw new ArgumentException("password must be between 6-20 characters");
+                }
+                if (!Regex.IsMatch(value, @"^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).+$")){
+                    throw new ArgumentException("password must include at least one uppercase letter, one lowercase character, and a number");
                 }
                 password = value;
             }
         }
 
-        internal User(string password, string email, string username)
+        internal bool IsLoggedIn
         {
-            this.Password = password;
-            this.Email = email;
-            this.Username = username;
+            get => isLoggedIn;
+            set
+            {
+                isLoggedIn = value;
+            }
         }
-
     }
 }

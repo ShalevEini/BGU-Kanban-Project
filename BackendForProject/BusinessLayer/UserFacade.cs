@@ -9,19 +9,21 @@ namespace BackendForProject.BusinessLayer
     internal class UserFacade
     {
         private readonly Dictionary<string, User> _users = new Dictionary<string, User>();
+        private readonly Dictionary<string, User> _usersByEmail = new Dictionary<string, User>();
 
-        public void Register(string email, string username, string password)
+        internal void Register(string email, string username, string password)
         {
-            if (_users.ContainsKey(email))
-            {
-                throw new Exception($"Email {email} already exists");
-            }
             if (_users.ContainsKey(username))
             {
                 throw new Exception($"Username {username} already exists");
             }
+            else if (_usersByEmail.ContainsKey(email))
+            {
+                throw new Exception($"Email {email} already exists");
+            }
             User u = new User(email, username, password);
             _users.Add(username, u);
+            _usersByEmail.Add(email, u);
         }
 
         internal void SignIn(string username, string password)
@@ -30,12 +32,8 @@ namespace BackendForProject.BusinessLayer
             { 
                 if (user.Password == password)
                 {
-                    user.isLoggedIn = true;
+                    user.IsLoggedIn = true;
                 }
-            }
-            else
-            {
-                throw new Exception("Incorrect Username or Password");
             }
         }
 
@@ -43,14 +41,33 @@ namespace BackendForProject.BusinessLayer
         {
             if (_users.TryGetValue(username, out User user))
             {
-                if (user.isLoggedIn)
+                if (user.IsLoggedIn)
                 {
-                    user.isLoggedIn = false;
+                    user.IsLoggedIn = false;
                 }
             }
-            else
+        }
+
+        internal void ChangePassword(string username, string yourPassword, string newPassword)
+        {
+            if (_users.TryGetValue(username, out User user))
             {
-                throw new Exception("You are not signed in");
+                if (user.IsLoggedIn)
+                {
+                    if (yourPassword != user.Password)
+                    {
+                        throw new Exception("incorrect password");
+                    }
+                    if (newPassword == user.Password)
+                    {
+                        throw new Exception("new password must be different from your password");
+                    }
+                    user.Password = newPassword;
+                }  
+                else
+                {
+                    throw new Exception("you must sign in");
+                }
             }
         }
     }

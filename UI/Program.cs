@@ -8,11 +8,11 @@ namespace UI
         static void Main(string[] args)
         {
             UserService us = new UserService();
-            Console.WriteLine(us.Register("abc", "adc", "adds"));
-            Response response = JsonSerializer.Deserialize<Response>(us.Register("abc", "adc", "adds"));
-            Console.WriteLine(response.ErrorMessage);
-            Tests test = new Tests(us);
-            test.runTests();
+            Console.WriteLine(us.Register("abc@", "Leon123", "Heyyyyy69"));
+            Console.WriteLine(us.Register("abc@", "Leon123", "Heyyyyy69"));
+
+            //Response response = JsonSerializer.Deserialize<Response>(us.Register("abc", "adc", "adds"));
+            //Console.WriteLine(response.ErrorMessage);
         }
     }
 }
