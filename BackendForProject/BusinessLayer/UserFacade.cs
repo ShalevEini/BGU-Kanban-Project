@@ -8,8 +8,8 @@ namespace BackendForProject.BusinessLayer
 {
     internal class UserFacade
     {
-        private readonly Dictionary<string, User> _users = new Dictionary<string, User>();
-        private readonly Dictionary<string, User> _usersByEmail = new Dictionary<string, User>();
+        private readonly Dictionary<string, UserBL> _users = new Dictionary<string, UserBL>();
+        private readonly Dictionary<string, UserBL> _usersByEmail = new Dictionary<string, UserBL>();
 
         internal void Register(string email, string username, string password)
         {
@@ -21,14 +21,14 @@ namespace BackendForProject.BusinessLayer
             {
                 throw new Exception($"Email {email} already exists");
             }
-            User u = new User(email, username, password);
+            UserBL u = new UserBL(email, username, password);
             _users.Add(username, u);
             _usersByEmail.Add(email, u);
         }
 
         internal void SignIn(string username, string password)
         {
-            if (_users.TryGetValue(username, out User user)) 
+            if (_users.TryGetValue(username, out UserBL user)) 
             { 
                 if (user.Password == password)
                 {
@@ -39,7 +39,7 @@ namespace BackendForProject.BusinessLayer
 
         internal void SignOut(string username)
         {
-            if (_users.TryGetValue(username, out User user))
+            if (_users.TryGetValue(username, out UserBL user))
             {
                 if (user.IsLoggedIn)
                 {
@@ -50,7 +50,7 @@ namespace BackendForProject.BusinessLayer
 
         internal void ChangePassword(string username, string yourPassword, string newPassword)
         {
-            if (_users.TryGetValue(username, out User user))
+            if (_users.TryGetValue(username, out UserBL user))
             {
                 if (user.IsLoggedIn)
                 {

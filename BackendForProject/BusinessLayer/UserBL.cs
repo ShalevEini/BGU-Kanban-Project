@@ -7,14 +7,14 @@ using System.Threading.Tasks;
 
 namespace BackendForProject.BusinessLayer
 {
-    public class User
+    public class UserBL
     {
         private string password;
         internal string email;
         internal string username;
         internal bool isLoggedIn;
 
-        internal User(string email, string username, string password)
+        internal UserBL(string email, string username, string password)
         {
             this.Password = password;
             this.Email = email;
@@ -28,8 +28,12 @@ namespace BackendForProject.BusinessLayer
             {
                 if (value == null)
                 {
-                    throw new ArgumentNullException("value");               
+                    throw new ArgumentNullException();               
                 }                
+                if (value == "")
+                {
+                    throw new Exception("Please insert an email");
+                }
                 email = value;
             }
         }
@@ -37,10 +41,15 @@ namespace BackendForProject.BusinessLayer
         internal string Username 
         {
             get => username;
-            set{
+            set
+            {
                 if (value == null)
                 {
-                    throw new ArgumentNullException("value");
+                    throw new ArgumentNullException();
+                }
+                if (value == "")
+                {
+                    throw new Exception("Please insert an email");
                 }
                 username = value;
             }
@@ -53,14 +62,14 @@ namespace BackendForProject.BusinessLayer
             {
                 if (value == null)
                 {
-                    throw new ArgumentNullException("password is null");
+                    throw new ArgumentNullException("Password is null");
                 }
                 if (value.Length < 6 || value.Length > 20)
                 {
-                    throw new ArgumentException("password must be between 6-20 characters");
+                    throw new ArgumentException("Password must be between 6-20 characters");
                 }
                 if (!Regex.IsMatch(value, @"^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).+$")){
-                    throw new ArgumentException("password must include at least one uppercase letter, one lowercase character, and a number");
+                    throw new ArgumentException("Password must include at least one uppercase letter, one lowercase character, and a number");
                 }
                 password = value;
             }

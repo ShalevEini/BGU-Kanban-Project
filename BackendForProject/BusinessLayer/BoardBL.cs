@@ -7,14 +7,14 @@ using System.Threading.Tasks;
 
 namespace BackendForProject.BusinessLayer
 {
-    internal class Board
+    internal class BoardBL
     {
         internal string name;
         internal int backlogLimit;
         internal int inprogressLimit;
         internal int doneLimit;
 
-        internal Board(string name)
+        internal BoardBL(string name)
         {
             this.name = name;
             this.backlogLimit = int.MaxValue;
@@ -22,7 +22,7 @@ namespace BackendForProject.BusinessLayer
             this.doneLimit = int.MaxValue;
         }
 
-        internal Board(string name, int backlogLimit, int inprogressLimit, int doneLimit)
+        internal BoardBL(string name, int backlogLimit, int inprogressLimit, int doneLimit)
         {
             this.name = name;
             this.backlogLimit = backlogLimit;

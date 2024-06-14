@@ -13,9 +13,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BackendForProject.csproj",
-      "projectName": "BackendForProject",
-      "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BackendForProject.csproj",
+      "projectUniqueName": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\Backend.csproj",
+      "projectName": "Backend",
+      "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\Backend.csproj",
       "packagesPath": "C:\\Users\\shale\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\obj\\",
       "projectStyle": "PackageReference",

@@ -9,23 +9,23 @@ namespace BackendForProject.BusinessLayer
 {
     internal class BoardFacade
     {
-        private readonly Dictionary<string, List<Board>> _boards = new Dictionary<string, List<Board>>();
+        private readonly Dictionary<string, List<BoardBL>> _boards = new Dictionary<string, List<BoardBL>>();
 
         internal void CreateBoard(string username, string boardName)
         {
             if (_boards.ContainsKey(username))
             {
-                foreach(Board b in _boards[username])
+                foreach(BoardBL b in _boards[username])
                 {
                     if (b.name == boardName)
-                        throw new Exception("boardName is already exist");
+                        throw new Exception("Board name is already exist");
                 }
-                _boards[username].Add(new Board(boardName));
+                _boards[username].Add(new BoardBL(boardName));
             }
             else
             {
-                List<Board> boards = new List<Board>();
-                Board b = new Board(boardName);
+                List<BoardBL> boards = new List<BoardBL>();
+                BoardBL b = new BoardBL(boardName);
                 boards.Add(b);
                 _boards.Add(username, boards);
             }
@@ -36,7 +36,7 @@ namespace BackendForProject.BusinessLayer
             if (_boards.ContainsKey(username))
             {
                 bool found = false;
-                foreach (Board board in _boards[username])
+                foreach (BoardBL board in _boards[username])
                 {
                     if (board.name == boardName)
                     {
@@ -45,10 +45,10 @@ namespace BackendForProject.BusinessLayer
                     }
                 }
                 if (!found)
-                    throw new Exception("board name doesn't exist");
+                    throw new Exception("Board name doesn't exist");
             }
             else
-                throw new Exception("you don't have any boards");
+                throw new Exception("You don't have any boards");
         }
 
         internal void LimitBacklog(string username, string boardName, int limit)

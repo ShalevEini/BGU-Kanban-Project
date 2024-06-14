@@ -2,28 +2,28 @@
   "version": 3,
   "targets": {
     "net6.0": {
-      "BackendForProject/1.0.0": {
+      "Backend/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v6.0",
         "compile": {
-          "bin/placeholder/BackendForProject.dll": {}
+          "bin/placeholder/Backend.dll": {}
         },
         "runtime": {
-          "bin/placeholder/BackendForProject.dll": {}
+          "bin/placeholder/Backend.dll": {}
         }
       }
     }
   },
   "libraries": {
-    "BackendForProject/1.0.0": {
+    "Backend/1.0.0": {
       "type": "project",
-      "path": "../BackendForProject/BackendForProject.csproj",
-      "msbuildProject": "../BackendForProject/BackendForProject.csproj"
+      "path": "../BackendForProject/Backend.csproj",
+      "msbuildProject": "../BackendForProject/Backend.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net6.0": [
-      "BackendForProject >= 1.0.0"
+      "Backend >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -32,9 +32,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\UI.csproj",
-      "projectName": "UI",
-      "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\UI.csproj",
+      "projectUniqueName": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\BackendTests.csproj",
+      "projectName": "BackendTests",
+      "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\BackendTests.csproj",
       "packagesPath": "C:\\Users\\shale\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\obj\\",
       "projectStyle": "PackageReference",
@@ -53,8 +53,8 @@
         "net6.0": {
           "targetAlias": "net6.0",
           "projectReferences": {
-            "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BackendForProject.csproj": {
-              "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BackendForProject.csproj"
+            "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\Backend.csproj": {
+              "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\Backend.csproj"
             }
           }
         }
