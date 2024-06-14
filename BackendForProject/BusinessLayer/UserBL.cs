@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BackendForProject.BusinessLayer
+namespace Backend.BusinessLayer
 {
-    public class User
+    public class UserBL
     {
         private string password;
         private string email;
@@ -50,7 +50,7 @@ namespace BackendForProject.BusinessLayer
             }
         }
 
-        internal User(string password, string email, string username)
+        internal UserBL(string password, string email, string username)
         {
             this.Password = password;
             this.Email = email;

@@ -33,9 +33,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\lion2\\source\\repos\\BackendForProject\\UI\\UI.csproj",
-      "projectName": "UI",
-      "projectPath": "C:\\Users\\lion2\\source\\repos\\BackendForProject\\UI\\UI.csproj",
+      "projectUniqueName": "C:\\Users\\lion2\\source\\repos\\BackendForProject\\UI\\BackendTests.csproj",
+      "projectName": "BackendTests",
+      "projectPath": "C:\\Users\\lion2\\source\\repos\\BackendForProject\\UI\\BackendTests.csproj",
       "packagesPath": "C:\\Users\\lion2\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\lion2\\source\\repos\\BackendForProject\\UI\\obj\\",
       "projectStyle": "PackageReference",

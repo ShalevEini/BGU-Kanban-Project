@@ -14,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\lion2\\source\\repos\\BackendForProject\\BackendForProject\\BackendForProject.csproj",
-      "projectName": "BackendForProject",
-      "projectPath": "C:\\Users\\lion2\\source\\repos\\BackendForProject\\BackendForProject\\BackendForProject.csproj",
+      "projectUniqueName": "C:\\Users\\lion2\\source\\repos\\BackendForProject\\BackendForProject\\Backend.csproj",
+      "projectName": "Backend",
+      "projectPath": "C:\\Users\\lion2\\source\\repos\\BackendForProject\\BackendForProject\\Backend.csproj",
       "packagesPath": "C:\\Users\\lion2\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\lion2\\source\\repos\\BackendForProject\\BackendForProject\\obj\\",
       "projectStyle": "PackageReference",

@@ -7,7 +7,7 @@ using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
 
-namespace BackendForProject.ServiceLayer
+namespace Backend.ServiceLayer
 {
     public class UserService
     {
@@ -60,9 +60,19 @@ namespace BackendForProject.ServiceLayer
             }
         }
 
-        public string ChangePassword()
+        public string ChangePassword(string username,string yourPassword,string newPassword)
         {
-            return "";
+            try
+            {
+                userFacade.ChangePassword(username,yourPassword,newPassword);
+                Response response = new Response();
+                Console.WriteLine(JsonSerializer.Serialize(response));
+            }
+            catch (Exception ex)
+            {
+                Response response = new Response(ex.Message);
+                Console.WriteLine(JsonSerializer.Serialize(response));
+            }
         }
 
         public string GetInProgress()

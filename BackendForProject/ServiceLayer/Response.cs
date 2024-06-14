@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BackendForProject.ServiceLayer
+namespace Backend.ServiceLayer
 {
     public class Response
     {
