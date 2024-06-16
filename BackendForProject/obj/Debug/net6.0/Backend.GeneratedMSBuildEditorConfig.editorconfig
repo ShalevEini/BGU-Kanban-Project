@@ -8,6 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Backend
-build_property.ProjectDir = C:\Users\shale\VisualStudio\kanban-2024-2024-10-Project\BackendForProject\
+build_property.ProjectDir = C:\Users\shale\VisualStudio\kanban-2024-2024-10-BusinessLayer\BackendForProject\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 

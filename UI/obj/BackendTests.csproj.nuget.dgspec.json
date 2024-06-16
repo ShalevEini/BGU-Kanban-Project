@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\BackendTests.csproj": {}
+    "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\UI\\BackendTests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\Backend.csproj": {
+    "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\Backend.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\Backend.csproj",
+        "projectUniqueName": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\Backend.csproj",
         "projectName": "Backend",
-        "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\Backend.csproj",
+        "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\Backend.csproj",
         "packagesPath": "C:\\Users\\shale\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\obj\\",
+        "outputPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\shale\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -64,14 +64,14 @@
         }
       }
     },
-    "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\BackendTests.csproj": {
+    "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\UI\\BackendTests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\BackendTests.csproj",
+        "projectUniqueName": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\UI\\BackendTests.csproj",
         "projectName": "BackendTests",
-        "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\BackendTests.csproj",
+        "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\UI\\BackendTests.csproj",
         "packagesPath": "C:\\Users\\shale\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\obj\\",
+        "outputPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\UI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\shale\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -88,8 +88,8 @@
           "net6.0": {
             "targetAlias": "net6.0",
             "projectReferences": {
-              "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\Backend.csproj": {
-                "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\Backend.csproj"
+              "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\Backend.csproj": {
+                "projectPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\Backend.csproj"
               }
             }
           }

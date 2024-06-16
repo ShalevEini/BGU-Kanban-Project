@@ -1,49 +1,49 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\",
+  "WorkspaceRootPath": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-project\\backendforproject\\businesslayer\\taskfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-businesslayer\\backendforproject\\businesslayer\\taskfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\businesslayer\\taskfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-project\\backendforproject\\businesslayer\\boardfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\businesslayer\\boardfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-project\\backendforproject\\businesslayer\\boardbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\businesslayer\\boardbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-project\\backendforproject\\businesslayer\\taskbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\businesslayer\\taskbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-project\\backendforproject\\businesslayer\\userfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-businesslayer\\backendforproject\\businesslayer\\userfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\businesslayer\\userfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-project\\backendforproject\\servicelayer\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-businesslayer\\backendforproject\\businesslayer\\boardfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\businesslayer\\boardfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-businesslayer\\backendforproject\\businesslayer\\taskbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\businesslayer\\taskbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-businesslayer\\backendforproject\\businesslayer\\boardbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\businesslayer\\boardbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-businesslayer\\backendforproject\\servicelayer\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\servicelayer\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-project\\backendforproject\\servicelayer\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-businesslayer\\backendforproject\\servicelayer\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\servicelayer\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-project\\backendforproject\\businesslayer\\userbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-businesslayer\\backendforproject\\businesslayer\\userbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\businesslayer\\userbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D2D50FAB-F6E6-4360-AD63-AF77B4A31A66}|UI\\BackendTests.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-project\\ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D2D50FAB-F6E6-4360-AD63-AF77B4A31A66}|UI\\BackendTests.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-businesslayer\\ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2D50FAB-F6E6-4360-AD63-AF77B4A31A66}|UI\\BackendTests.csproj|solutionrelative:ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D2D50FAB-F6E6-4360-AD63-AF77B4A31A66}|UI\\BackendTests.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-project\\ui\\backendtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{D2D50FAB-F6E6-4360-AD63-AF77B4A31A66}|UI\\BackendTests.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-businesslayer\\ui\\backendtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{D2D50FAB-F6E6-4360-AD63-AF77B4A31A66}|UI\\BackendTests.csproj|solutionrelative:ui\\backendtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-project\\backendforproject\\backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|c:\\users\\shale\\visualstudio\\kanban-2024-2024-10-businesslayer\\backendforproject\\backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{87BBFE3B-ABC2-459C-9722-B9FFA9CB6C75}|BackendForProject\\Backend.csproj|solutionrelative:backendforproject\\backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
@@ -54,56 +54,41 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 9,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\ServiceLayer\\UserService.cs",
-              "RelativeDocumentMoniker": "BackendForProject\\ServiceLayer\\UserService.cs",
-              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\ServiceLayer\\UserService.cs",
-              "RelativeToolTip": "BackendForProject\\ServiceLayer\\UserService.cs",
-              "ViewState": "AQIAAAkAAAAAAAAAAAAAAA0AAAAeAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-06-14T14:43:57.742Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\ServiceLayer\\User.cs",
+              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\ServiceLayer\\User.cs",
               "RelativeDocumentMoniker": "BackendForProject\\ServiceLayer\\User.cs",
-              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\ServiceLayer\\User.cs",
+              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\ServiceLayer\\User.cs",
               "RelativeToolTip": "BackendForProject\\ServiceLayer\\User.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-06-14T14:43:53.194Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-06-14T14:43:53.194Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\UI\\Program.cs",
               "RelativeDocumentMoniker": "UI\\Program.cs",
-              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\Program.cs",
+              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\UI\\Program.cs",
               "RelativeToolTip": "UI\\Program.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-06-14T14:06:41.177Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-06-14T14:06:41.177Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "TaskBL.cs",
-              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\TaskBL.cs",
+              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\TaskBL.cs",
               "RelativeDocumentMoniker": "BackendForProject\\BusinessLayer\\TaskBL.cs",
-              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\TaskBL.cs",
+              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\TaskBL.cs",
               "RelativeToolTip": "BackendForProject\\BusinessLayer\\TaskBL.cs",
-              "ViewState": "AQIAAAgAAAAAAAAAAAAxwEQAAAAgAAAA",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAEQAAAAgAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-06-14T13:50:01.832Z",
               "EditorCaption": ""
@@ -111,75 +96,71 @@
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "Backend",
-              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\Backend.csproj",
+              "Title": "Backend.csproj",
+              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\Backend.csproj",
               "RelativeDocumentMoniker": "BackendForProject\\Backend.csproj",
-              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\Backend.csproj",
+              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\Backend.csproj",
               "RelativeToolTip": "BackendForProject\\Backend.csproj",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2024-06-14T13:41:19.195Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-06-14T13:41:19.195Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "BackendTests",
-              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\BackendTests.csproj",
+              "Title": "BackendTests.csproj",
+              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\UI\\BackendTests.csproj",
               "RelativeDocumentMoniker": "UI\\BackendTests.csproj",
-              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\UI\\BackendTests.csproj",
+              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\UI\\BackendTests.csproj",
               "RelativeToolTip": "UI\\BackendTests.csproj",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2024-06-14T13:41:11.484Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-06-14T13:41:11.484Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "BoardFacade.cs",
-              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\BoardFacade.cs",
+              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\BoardFacade.cs",
               "RelativeDocumentMoniker": "BackendForProject\\BusinessLayer\\BoardFacade.cs",
-              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\BoardFacade.cs",
+              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\BoardFacade.cs",
               "RelativeToolTip": "BackendForProject\\BusinessLayer\\BoardFacade.cs",
-              "ViewState": "AQIAAAMAAAAAAAAAAAAAABcAAAANAAAA",
+              "ViewState": "AQIAABwAAAAAAAAAAAAQwA8AAAAuAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-06-14T13:41:11.349Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "BoardBL.cs",
-              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\BoardBL.cs",
+              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\BoardBL.cs",
               "RelativeDocumentMoniker": "BackendForProject\\BusinessLayer\\BoardBL.cs",
-              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\BoardBL.cs",
+              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\BoardBL.cs",
               "RelativeToolTip": "BackendForProject\\BusinessLayer\\BoardBL.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-06-14T13:41:11.317Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-06-14T13:41:11.317Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "UserBL.cs",
-              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\UserBL.cs",
+              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\UserBL.cs",
               "RelativeDocumentMoniker": "BackendForProject\\BusinessLayer\\UserBL.cs",
-              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\UserBL.cs",
+              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\UserBL.cs",
               "RelativeToolTip": "BackendForProject\\BusinessLayer\\UserBL.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-06-14T13:41:11.286Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-06-14T13:41:11.286Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "UserFacade.cs",
-              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\UserFacade.cs",
+              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\UserFacade.cs",
               "RelativeDocumentMoniker": "BackendForProject\\BusinessLayer\\UserFacade.cs",
-              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\UserFacade.cs",
+              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\UserFacade.cs",
               "RelativeToolTip": "BackendForProject\\BusinessLayer\\UserFacade.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAqAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -190,14 +171,26 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "TaskFacade.cs",
-              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\TaskFacade.cs",
+              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\TaskFacade.cs",
               "RelativeDocumentMoniker": "BackendForProject\\BusinessLayer\\TaskFacade.cs",
-              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-Project\\BackendForProject\\BusinessLayer\\TaskFacade.cs",
+              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\BusinessLayer\\TaskFacade.cs",
               "RelativeToolTip": "BackendForProject\\BusinessLayer\\TaskFacade.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAoAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAdAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-06-14T13:41:10.627Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\ServiceLayer\\UserService.cs",
+              "RelativeDocumentMoniker": "BackendForProject\\ServiceLayer\\UserService.cs",
+              "ToolTip": "C:\\Users\\shale\\VisualStudio\\kanban-2024-2024-10-BusinessLayer\\BackendForProject\\ServiceLayer\\UserService.cs",
+              "RelativeToolTip": "BackendForProject\\ServiceLayer\\UserService.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAA0AAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-14T14:43:57.742Z"
             }
           ]
         }
