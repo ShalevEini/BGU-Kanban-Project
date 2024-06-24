@@ -49,10 +49,22 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
     /// </summary>
     public class GradingService
     {
+<<<<<<< HEAD
 
         public GradingService()
         {
             throw new NotImplementedException();
+=======
+        private UserService us;
+        private BoardService bs;
+        private TaskService ts;
+
+        public GradingService()
+        {
+            us = new UserService();
+            bs = new BoardService(us);
+            ts = new TaskService(bs);
+>>>>>>> master
         }
 
 
@@ -64,7 +76,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string Register(string email, string password)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return us.Register(email, password);
+>>>>>>> master
         }
 
 
@@ -76,7 +92,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>A response with the user's email, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string Login(string email, string password)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return us.Login(email, password);
+>>>>>>> master
         }
 
 
@@ -87,7 +107,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string Logout(string email)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return us.Logout(email);
+>>>>>>> master
         }
 
         /// <summary>
@@ -100,7 +124,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string LimitColumn(string email, string boardName, int columnOrdinal, int limit)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return bs.LimitColumn(email, boardName, columnOrdinal, limit);
+>>>>>>> master
         }
 
         /// <summary>
@@ -112,7 +140,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>A response with the column's limit, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string GetColumnLimit(string email, string boardName, int columnOrdinal)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return bs.GetColumnLimit(email, boardName, columnOrdinal);
+>>>>>>> master
         }
 
 
@@ -125,7 +157,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>A response with the column's name, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string GetColumnName(string email, string boardName, int columnOrdinal)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return bs.GetColumnName(email, boardName, columnOrdinal);
+>>>>>>> master
         }
 
 
@@ -140,7 +176,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string AddTask(string email, string boardName, string title, string description, DateTime dueDate)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return ts.AddTask(email, boardName, title, description, dueDate);
+>>>>>>> master
         }
 
 
@@ -155,7 +195,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string UpdateTaskDueDate(string email, string boardName, int columnOrdinal, int taskId, DateTime dueDate)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return ts.UpdateTaskDueDate(email, boardName, columnOrdinal, taskId, dueDate);
+>>>>>>> master
         }
 
 
@@ -170,7 +214,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string UpdateTaskTitle(string email, string boardName, int columnOrdinal, int taskId, string title)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return ts.UpdateTaskTitle(email, boardName, columnOrdinal , taskId, title);
+>>>>>>> master
         }
 
 
@@ -185,7 +233,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string UpdateTaskDescription(string email, string boardName, int columnOrdinal, int taskId, string description)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return ts.UpdateTaskDescription(email, boardName , columnOrdinal , taskId, description);
+>>>>>>> master
         }
 
 
@@ -199,7 +251,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string AdvanceTask(string email, string boardName, int columnOrdinal, int taskId)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return ts.AdvanceTask(email, boardName , columnOrdinal , taskId);
+>>>>>>> master
         }
 
 
@@ -212,7 +268,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>A response with a list of the column's tasks, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string GetColumn(string email, string boardName, int columnOrdinal)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return bs.GetColumn(email, boardName, columnOrdinal);   
+>>>>>>> master
         }
 
 
@@ -224,7 +284,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string CreateBoard(string email, string name)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return bs.CreateBoard(email, name);
+>>>>>>> master
         }
 
 
@@ -236,7 +300,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string DeleteBoard(string email, string name)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return bs.DeleteBoard(email, name);
+>>>>>>> master
         }
 
 
@@ -247,7 +315,11 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>A response with a list of the in-progress tasks of the user, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string InProgressTasks(string email)
         {
+<<<<<<< HEAD
             throw new NotImplementedException();
+=======
+            return bs.InProgressTasks(email);
+>>>>>>> master
         }
     }
 }
