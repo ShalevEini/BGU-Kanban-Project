@@ -1,8 +1,10 @@
 ﻿using IntroSE.Kanban.Backend.ServiceLayer;
+using log4net;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Text.Json;
 using System.Threading.Tasks;
 
 namespace IntroSE.Kanban.Backend.BusinessLayer
@@ -11,23 +13,28 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
     {
         private readonly Dictionary<int, TaskBL> _tasks;
         private readonly BoardFacade _boardFacade;
-        private int someID;
+        private int tasksID;
 
         internal TaskFacade(BoardFacade boardFacade)
         {
             _tasks = new Dictionary<int, TaskBL>();
             _boardFacade = boardFacade ?? throw new ArgumentNullException(nameof(boardFacade));
-            this.someID = 0;
+            this.tasksID = 0;
         }
 
         internal void AddTask(string email, string boardName, string title, string description, DateTime dueDate)
         {
             if (_boardFacade._userFacade.GetUser(email).IsLoggedIn)
             {
-                TaskBL task = new TaskBL(title, description, dueDate, someID);
-                someID++;
+                BoardBL board =_boardFacade.GetBoard(email, boardName);
+                if (!board.Members.Contains(email))
+                {
+                    throw new Exception("Only members can add tasks");
+                }
+                TaskBL task = new TaskBL(title, description, dueDate, tasksID);
+                tasksID++;
                 _tasks.Add(task.TaskID, task);
-                _boardFacade.GetBoard(email, boardName).AddTask(task);
+                board.AddTask(task);
                     
             }
             else
@@ -40,6 +47,7 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
         {
             if (_boardFacade._userFacade.GetUser(email).IsLoggedIn)
             {
+                CheckAssignee(email, taskId);
                 GetTask(taskId).UpdateDueDate(dueDate);
             }
             else
@@ -52,6 +60,7 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
         {
             if (_boardFacade._userFacade.GetUser(email).IsLoggedIn)
             {
+                CheckAssignee(email, taskId);
                 GetTask(taskId).UpdateTitle(title);
             }
             else
@@ -64,6 +73,7 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
         {
             if (_boardFacade._userFacade.GetUser(email).IsLoggedIn)
             {
+                CheckAssignee(email, taskId);
                 GetTask(taskId).UpdateDescription(description);
             }
             else
@@ -76,6 +86,7 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
         {
             if (_boardFacade._userFacade.GetUser(email).IsLoggedIn)
             {
+                CheckAssignee(email, taskId);
                 BoardBL board = _boardFacade.GetBoard(email, boardName);
                 TaskBL task = GetTask(taskId);                
                 switch (columnOrdinal)
@@ -114,6 +125,27 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
                 throw new Exception("Task ID not found");
             }
             return _tasks[taskId];
+        }
+
+        internal void CheckAssignee(string email, int taskID)
+        {
+            if (_tasks[taskID].EmailAssignee != email)
+            {
+                throw new Exception("Only the assignee can advance this task");
+            }
+        }
+
+        internal void AssignTask(string email, string boardName, int columnOrdinal, int taskID, string emailAssignee)
+        {
+            if (_boardFacade._userFacade.GetUser(email).IsLoggedIn)
+            {
+                CheckAssignee(email, taskID);
+                GetTask(taskID).EmailAssignee = emailAssignee;
+            }
+            else
+            {
+                throw new Exception("Please sign in");
+            }
         }
     }
 }

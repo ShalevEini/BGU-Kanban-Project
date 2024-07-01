@@ -14,6 +14,7 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
         internal DateTime CreationTime;
         internal DateTime DueDate;
         internal int Column;
+        internal string EmailAssignee;
 
         internal TaskBL(string title, string description, DateTime dueDate, int taskID)
         {
@@ -23,6 +24,7 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
             CreationTime = DateTime.Now;
             DueDate = dueDate;
             Column = 0;
+            EmailAssignee = "";
         }
 
         internal void UpdateTitle(string title)
