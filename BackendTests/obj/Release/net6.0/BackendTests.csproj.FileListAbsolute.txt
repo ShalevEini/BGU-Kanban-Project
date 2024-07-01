@@ -1,0 +1,5 @@
+C:\Users\shale\VisualStudio\kanban-2024-2024-10-main\BackendTests\obj\Release\net6.0\BackendTests.csproj.AssemblyReference.cache
+C:\Users\shale\VisualStudio\kanban-2024-2024-10-main\BackendTests\obj\Release\net6.0\BackendTests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shale\VisualStudio\kanban-2024-2024-10-main\BackendTests\obj\Release\net6.0\BackendTests.AssemblyInfoInputs.cache
+C:\Users\shale\VisualStudio\kanban-2024-2024-10-main\BackendTests\obj\Release\net6.0\BackendTests.AssemblyInfo.cs
+C:\Users\shale\VisualStudio\kanban-2024-2024-10-main\BackendTests\obj\Release\net6.0\BackendTests.csproj.CoreCompileInputs.cache

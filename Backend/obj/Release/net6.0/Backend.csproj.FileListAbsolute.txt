@@ -1,0 +1,5 @@
+C:\Users\shale\VisualStudio\kanban-2024-2024-10-main\Backend\obj\Release\net6.0\Backend.csproj.AssemblyReference.cache
+C:\Users\shale\VisualStudio\kanban-2024-2024-10-main\Backend\obj\Release\net6.0\Backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shale\VisualStudio\kanban-2024-2024-10-main\Backend\obj\Release\net6.0\Backend.AssemblyInfoInputs.cache
+C:\Users\shale\VisualStudio\kanban-2024-2024-10-main\Backend\obj\Release\net6.0\Backend.AssemblyInfo.cs
+C:\Users\shale\VisualStudio\kanban-2024-2024-10-main\Backend\obj\Release\net6.0\Backend.csproj.CoreCompileInputs.cache
