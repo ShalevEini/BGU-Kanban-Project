@@ -11,9 +11,9 @@ namespace BackendTests
     internal class UserServiceTests1
     {
         ServiceFactory sf;
-        public UserServiceTests1()
+        public UserServiceTests1(ServiceFactory serviceFactory)
         {
-            sf = new ServiceFactory();
+            this.sf = serviceFactory;
         }
         public void RunTests()
         {
@@ -21,6 +21,9 @@ namespace BackendTests
             Login_test();
             Logout_test();
             ChangePassword_test();
+            DeleteData_test();
+            LoadData_test();
+
         }
 
         /// <summary>
@@ -28,21 +31,21 @@ namespace BackendTests
         /// </summary>
         private void Register_test()
         {
-            Response response = JsonSerializer.Deserialize<Response>(sf.userService.Register("test@gmail.com", "123456"));
+            Response response = JsonSerializer.Deserialize<Response>(sf.us.Register("test@gmail.com", "123456"));
             if (response.ErrorMessage != null)
             {
                 Console.WriteLine("Great, it is not good because: " + response.ErrorMessage);
             }
             else Console.WriteLine("Failure in password setting.");
 
-            response = JsonSerializer.Deserialize<Response>(sf.userService.Register("test@gmail.com", "123456AA"));
+            response = JsonSerializer.Deserialize<Response>(sf.us.Register("test@gmail.com", "123456AA"));
             if (response.ErrorMessage != null)
             {
                 Console.WriteLine("Great, it is not good because: " + response.ErrorMessage);
             }
             else Console.WriteLine("Failure in password setting.");
 
-            response = JsonSerializer.Deserialize<Response>(sf.userService.Register("test@gmail.com", "123456Aa"));
+            response = JsonSerializer.Deserialize<Response>(sf.us.Register("test@gmail.com", "123456Aa"));
             if (response.ErrorMessage == null)
             {
                 Console.WriteLine("Success in setting a proper password.");
@@ -55,15 +58,15 @@ namespace BackendTests
         /// </summary>
         private void Login_test()
         {
-            Response response = JsonSerializer.Deserialize<Response>(sf.userService.Login("test@gmail.com", "123456Aa"));
+            Response response = JsonSerializer.Deserialize<Response>(sf.us.Login("test@gmail.com", "123456Aa"));
             if (response.ErrorMessage != null)
             {
                 Console.WriteLine("Great, the user should already be logged in: " + response.ErrorMessage);
             }
             else Console.WriteLine("Failed, the user should not be able to log in twice.");
 
-            sf.userService.Logout("test@gmail.com");
-            response = JsonSerializer.Deserialize<Response>(sf.userService.Login("no-one@gmail.com", "123456Aa"));
+            sf.us.Logout("test@gmail.com");
+            response = JsonSerializer.Deserialize<Response>(sf.us.Login("no-one@gmail.com", "123456Aa"));
 
             if (response.ErrorMessage != null)
             {
@@ -77,7 +80,7 @@ namespace BackendTests
         /// </summary>
         private void Logout_test()
         {
-            Response response = JsonSerializer.Deserialize<Response>(sf.userService.Logout("test@gmail.com"));
+            Response response = JsonSerializer.Deserialize<Response>(sf.us.Logout("test@gmail.com"));
 
             if (response.ErrorMessage != null)
             {
@@ -85,7 +88,7 @@ namespace BackendTests
             }
             else Console.WriteLine("There's no possibility to log out an already logged out user.");
 
-            response = JsonSerializer.Deserialize<Response>(sf.userService.Logout("hello@walla.com"));
+            response = JsonSerializer.Deserialize<Response>(sf.us.Logout("hello@walla.com"));
 
             if (response.ErrorMessage != null)
             {
@@ -99,21 +102,47 @@ namespace BackendTests
         /// </summary>
         private void ChangePassword_test()
         {
-            Response response = JsonSerializer.Deserialize<Response>(sf.userService.ChangePassword("test@gmail.com", "123456Aa", "123456Bb"));
+            Response response = JsonSerializer.Deserialize<Response>(sf.us.ChangePassword("test@gmail.com", "123456Aa", "123456Bb"));
             if (response.ErrorMessage != null)
             {
                 Console.WriteLine("Great, no non-logged in user is not allowed to change password: " + response.ErrorMessage);
             }
             else Console.WriteLine("Failed, a non-logged in user should not be allowed to change password");
-            sf.userService.Login("test@gmail.com", "123456Aa");
+            sf.us.Login("test@gmail.com", "123456Aa");
 
-            response = JsonSerializer.Deserialize<Response>(sf.userService.ChangePassword("test@gmail.com", "123456Aa", "123456BB"));
+            response = JsonSerializer.Deserialize<Response>(sf.us.ChangePassword("test@gmail.com", "123456Aa", "123456BB"));
             if (response.ErrorMessage != null)
             {
                 Console.WriteLine("Great, a password can always be changed to something else properly: " + response.ErrorMessage);
             }
         }
 
+        /// <summary>
+        /// The method checks the ability to remove all user data. 
+        /// </summary>
+
+        private void DeleteData_test()
+        {
+            Response response = JsonSerializer.Deserialize<Response>(sf.us.DeleteData());
+            if (response.ErrorMessage == null)
+            {
+                Console.WriteLine("Great, the entire user data is deleted.");
+            }
+            else Console.WriteLine("Failed, could not delete an existent user data.");
+        }
+
+        /// <summary>
+        /// The method checks the ability to load all user data. 
+        /// </summary>
+        private void LoadData_test()
+        {
+            Response response = JsonSerializer.Deserialize<Response>(sf.us.LoadData());
+            if (response.ErrorMessage == null)
+            {
+                Console.WriteLine("Great, the entire user data is loaded.");
+            }
+            else Console.WriteLine("Failed, could not load the user data.");
+        }
 
     }
 }

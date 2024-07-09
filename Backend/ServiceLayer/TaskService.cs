@@ -11,14 +11,15 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
 {
     public class TaskService
     {
-        private static readonly ILog log = LogManager.GetLogger(typeof(TaskService));
+        internal readonly ILog log;
         private readonly TaskFacade _taskFacade;
         private readonly BoardService _boardService;
 
         public TaskService(BoardService boardService)
         {
             _boardService = boardService;
-            _taskFacade = new TaskFacade(_boardService._boardFacade);           
+            _taskFacade = new TaskFacade(_boardService._boardFacade);
+            this.log = _boardService.log;
         }
 
         /// <summary>
@@ -136,6 +137,74 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
             catch (Exception ex)
             {
                 log.Error($"Failed to advance task: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        /// <summary>
+        /// Assigns a task to a user
+        /// </summary>
+        /// <param name="email">Email of the user. Must be logged in</param>
+        /// <param name="boardName">The name of the board</param>
+        /// <param name="columnOrdinal">The column number. The first column is 0, the number increases by 1 for each column</param>
+        /// <param name="taskID">The task to be updated identified a task ID</param>        
+        /// <param name="emailAssignee">Email of the asignee user</param>
+        /// <returns>A JSON string representing the response. If successful, returns an empty response which indicating success; otherwise, returns an error message.</returns>
+        public string AssignTask(string email, string boardName, int columnOrdinal, int taskID, string emailAssignee)
+        {
+            try
+            {
+                _taskFacade.AssignTask(email, boardName, columnOrdinal, taskID, emailAssignee);
+                log.Info($"Task assigned to: {emailAssignee}");
+                return JsonSerializer.Serialize(new Response());
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to assign task: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        ///<summary>Deletes all persisted data.
+        ///<para>
+        ///<b>IMPORTANT:</b> 
+        ///In some cases we will call LoadData when the program starts and in other cases we will call DeleteData. Make sure you support both options.
+        ///</para>
+        /// </summary>
+        /// <returns>A JSON string representing the response. If successful, returns an empty response which indicating success; otherwise, returns an error message.</returns>
+        public string DeleteData()
+        {
+            try
+            {
+                _taskFacade.DeleteData();
+                log.Info($"Data has deleted successfuly");
+                return JsonSerializer.Serialize(new Response());
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to delete data: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        ///<summary>Loads all persisted data.
+        ///<para>
+        ///<b>IMPORTANT:</b> When starting the system via the GradingService - do not load the data automatically, only through this method. 
+        ///In some cases we will call LoadData when the program starts and in other cases we will call DeleteData. Make sure you support both options.
+        ///</para>
+        /// </summary>
+        /// <returns>A JSON string representing the response. If successful, returns an empty response which indicating success; otherwise, returns an error message.</returns>
+        public string LoadData()
+        {
+            try
+            {
+                _taskFacade.LoadData();
+                log.Info($"Data has been loaded successfuly");
+                return JsonSerializer.Serialize(new Response());
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to load data: {ex.Message}");
                 return JsonSerializer.Serialize(new Response(ex.Message));
             }
         }

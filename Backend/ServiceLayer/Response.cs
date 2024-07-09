@@ -10,8 +10,6 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
     {
         public string? ErrorMessage { get; set; }
         public object? ReturnValue { get; set; }
-
-        //public bool isError { get => ErrorMessage != null; }
         public Response() 
         {
 

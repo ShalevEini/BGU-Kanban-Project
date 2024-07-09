@@ -3,6 +3,7 @@ using log4net;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
@@ -11,7 +12,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
 {
     public class BoardService
     {
-        private static readonly ILog log = LogManager.GetLogger(typeof(BoardService));
+        internal readonly ILog log;
         internal readonly BoardFacade _boardFacade;
         private UserService _userService;
 
@@ -19,8 +20,8 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         {
             _userService = userService;
             _boardFacade = new BoardFacade(_userService._userFacade);
+            this.log = _userService.log;
         }
-
         /// <summary>
         /// Creates a new board for the user with the specified email address and name.
         /// </summary>
@@ -178,6 +179,154 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
             catch (Exception ex)
             {
                 log.Error($"Failed to retrieve in-progress tasks: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        /// <summary>
+        /// Retrieves the list of IDs of all user's board.
+        /// </summary>
+        /// <param name="email">Email of the user. Must be logged in</param>
+        /// <returns>A JSON string representing the response. If successful, returns a response containing the list of IDs of all user's board; otherwise, returns an error message.</returns>
+        public string GetUserBoards(string email)
+        {
+            try
+            {
+                List<int> boardsID = _boardFacade.GetUserBoards(email);
+                log.Info($"Retrieved user's boards");
+                return JsonSerializer.Serialize(new Response(null, boardsID));
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to retrieve user's boards: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        /// <summary>
+        /// Adds a user as member to an existing board.
+        /// </summary>
+        /// <param name="email">The email of the user that joins the board. Must be logged in</param>
+        /// <param name="boardID">The board's ID</param>
+        /// <returns>A JSON string representing the response. If successful, returns an empty response which indicating success; otherwise, returns an error message.</returns>
+        public string JoinBoard(string email, int boardID)
+        {
+            try
+            {
+                _boardFacade.JoinBoard(email, boardID);
+                log.Info($"You joined board");
+                return JsonSerializer.Serialize(new Response());
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to join board: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        /// <summary>
+        /// Removes a user from the members list of a board.
+        /// </summary>
+        /// <param name="email">The email of the user. Must be logged in</param>
+        /// <param name="boardID">The board's ID</param>
+        /// <returns>A JSON string representing the response. If successful, returns an empty response which indicating success; otherwise, returns an error message.</returns>
+        public string LeaveBoard(string email, int boardID)
+        {
+            try
+            {
+                _boardFacade.LeaveBoard(email, boardID);
+                log.Info($"You left the board");
+                return JsonSerializer.Serialize(new Response());
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to leave board: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        /// <summary>
+        /// Retrives a board's name
+        /// </summary>
+        /// <param name="boardId">The board's ID</param>
+        /// <returns>A JSON string representing the response. If successful, returns a response with the board's name; otherwise, returns an error message.</returns>
+        public string GetBoardName(int boardId)
+        {
+            try
+            {
+                string name = _boardFacade.GetBoardName(boardId);               
+                log.Info($"Retrieved board's name");
+                return JsonSerializer.Serialize(new Response(null, name));
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to retrieve board's name: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        /// <summary>
+        /// Transfers a board ownership.
+        /// </summary>
+        /// <param name="currentOwnerEmail">Email of the current owner. Must be logged in</param>
+        /// <param name="newOwnerEmail">Email of the new owner</param>
+        /// <param name="boardName">The name of the board</param>
+        /// <returns>A JSON string representing the response. If successful, returns an empty response which indicating success; otherwise, returns an error message.</returns>
+        public string TransferOwnership(string currentOwnerEmail, string newOwnerEmail, string boardName)
+        {
+            try
+            {
+                _boardFacade.TransferOwnership(currentOwnerEmail, newOwnerEmail, boardName);
+                log.Info($"Ownership has transfered successfuly");
+                return JsonSerializer.Serialize(new Response());
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to transfer ownership: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        ///<summary>Deletes all persisted data.
+        ///<para>
+        ///<b>IMPORTANT:</b> 
+        ///In some cases we will call LoadData when the program starts and in other cases we will call DeleteData. Make sure you support both options.
+        ///</para>
+        /// </summary>
+        /// <returns>A JSON string representing the response. If successful, returns an empty response which indicating success; otherwise, returns an error message.</returns>
+        public string DeleteData()
+        {
+            try
+            {
+                _boardFacade.DeleteData();
+                log.Info($"Data has deleted successfuly");
+                return JsonSerializer.Serialize(new Response());
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to delete data: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        ///<summary>Loads all persisted data.
+        ///<para>
+        ///<b>IMPORTANT:</b> When starting the system via the GradingService - do not load the data automatically, only through this method. 
+        ///In some cases we will call LoadData when the program starts and in other cases we will call DeleteData. Make sure you support both options.
+        ///</para>
+        /// </summary>
+        /// <returns>A JSON string representing the response. If successful, returns an empty response which indicating success; otherwise, returns an error message.</returns>
+        public string LoadData()
+        {
+            try
+            {
+                _boardFacade.LoadData();
+                log.Info($"Data has been loaded successfuly");
+                return JsonSerializer.Serialize(new Response());
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to load data: {ex.Message}");
                 return JsonSerializer.Serialize(new Response(ex.Message));
             }
         }

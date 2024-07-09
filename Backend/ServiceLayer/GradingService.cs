@@ -49,23 +49,12 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
     /// </summary>
     public class GradingService
     {
-<<<<<<< HEAD
-
+        private ServiceFactory sf;
         public GradingService()
         {
-            throw new NotImplementedException();
-=======
-        private UserService us;
-        private BoardService bs;
-        private TaskService ts;
-
-        public GradingService()
-        {
-            us = new UserService();
-            bs = new BoardService(us);
-            ts = new TaskService(bs);
->>>>>>> master
+            sf = new ServiceFactory();
         }
+
 
 
         /// <summary>
@@ -76,11 +65,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string Register(string email, string password)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return us.Register(email, password);
->>>>>>> master
+            return sf.us.Register(email, password);
         }
 
 
@@ -92,11 +77,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>A response with the user's email, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string Login(string email, string password)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return us.Login(email, password);
->>>>>>> master
+            return sf.us.Login(email, password);
         }
 
 
@@ -107,11 +88,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string Logout(string email)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return us.Logout(email);
->>>>>>> master
+            return sf.us.Logout(email);
         }
 
         /// <summary>
@@ -124,11 +101,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string LimitColumn(string email, string boardName, int columnOrdinal, int limit)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return bs.LimitColumn(email, boardName, columnOrdinal, limit);
->>>>>>> master
+            return sf.bs.LimitColumn(email, boardName, columnOrdinal, limit);
         }
 
         /// <summary>
@@ -140,11 +113,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>A response with the column's limit, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string GetColumnLimit(string email, string boardName, int columnOrdinal)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return bs.GetColumnLimit(email, boardName, columnOrdinal);
->>>>>>> master
+            return sf.bs.GetColumnLimit(email, boardName, columnOrdinal);
         }
 
 
@@ -157,11 +126,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>A response with the column's name, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string GetColumnName(string email, string boardName, int columnOrdinal)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return bs.GetColumnName(email, boardName, columnOrdinal);
->>>>>>> master
+            return sf.bs.GetColumnName(email, boardName, columnOrdinal);
         }
 
 
@@ -176,11 +141,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string AddTask(string email, string boardName, string title, string description, DateTime dueDate)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return ts.AddTask(email, boardName, title, description, dueDate);
->>>>>>> master
+            return sf.ts.AddTask(email, boardName, title, description, dueDate);
         }
 
 
@@ -195,11 +156,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string UpdateTaskDueDate(string email, string boardName, int columnOrdinal, int taskId, DateTime dueDate)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return ts.UpdateTaskDueDate(email, boardName, columnOrdinal, taskId, dueDate);
->>>>>>> master
+            return sf.ts.UpdateTaskDueDate(email, boardName, columnOrdinal, taskId, dueDate);
         }
 
 
@@ -214,11 +171,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string UpdateTaskTitle(string email, string boardName, int columnOrdinal, int taskId, string title)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return ts.UpdateTaskTitle(email, boardName, columnOrdinal , taskId, title);
->>>>>>> master
+            return sf.ts.UpdateTaskTitle(email, boardName, columnOrdinal , taskId, title);
         }
 
 
@@ -233,11 +186,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string UpdateTaskDescription(string email, string boardName, int columnOrdinal, int taskId, string description)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return ts.UpdateTaskDescription(email, boardName , columnOrdinal , taskId, description);
->>>>>>> master
+            return sf.ts.UpdateTaskDescription(email, boardName , columnOrdinal , taskId, description);
         }
 
 
@@ -251,11 +200,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string AdvanceTask(string email, string boardName, int columnOrdinal, int taskId)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return ts.AdvanceTask(email, boardName , columnOrdinal , taskId);
->>>>>>> master
+            return sf.ts.AdvanceTask(email, boardName , columnOrdinal , taskId);
         }
 
 
@@ -268,11 +213,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>A response with a list of the column's tasks, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string GetColumn(string email, string boardName, int columnOrdinal)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return bs.GetColumn(email, boardName, columnOrdinal);   
->>>>>>> master
+            return sf.bs.GetColumn(email, boardName, columnOrdinal);   
         }
 
 
@@ -284,11 +225,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string CreateBoard(string email, string name)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return bs.CreateBoard(email, name);
->>>>>>> master
+            return sf.bs.CreateBoard(email, name);
         }
 
 
@@ -300,11 +237,7 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string DeleteBoard(string email, string name)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return bs.DeleteBoard(email, name);
->>>>>>> master
+            return sf.bs.DeleteBoard(email, name);
         }
 
 
@@ -315,11 +248,101 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
         /// <returns>A response with a list of the in-progress tasks of the user, unless an error occurs (see <see cref="GradingService"/>)</returns>
         public string InProgressTasks(string email)
         {
-<<<<<<< HEAD
-            throw new NotImplementedException();
-=======
-            return bs.InProgressTasks(email);
->>>>>>> master
+            return sf.bs.InProgressTasks(email);
+        }
+
+        /* FROM HERE: NEW METHODS FOR MILESTONE 2-3 */
+
+        /// <summary>
+        /// This method returns a list of IDs of all user's boards.
+        /// </summary>
+        /// <param name="email">Email of the user. Must be logged in</param>
+        /// <returns>A response with a list of IDs of all user's boards, unless an error occurs (see <see cref="GradingService"/>)</returns>
+        public string GetUserBoards(string email)
+        {
+            return sf.bs.GetUserBoards(email);
+        }
+
+        /// <summary>
+        /// This method adds a user as member to an existing board.
+        /// </summary>
+        /// <param name="email">The email of the user that joins the board. Must be logged in</param>
+        /// <param name="boardID">The board's ID</param>
+        /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
+        public string JoinBoard(string email, int boardID)
+        {
+            return sf.bs.JoinBoard(email, boardID);
+        }
+
+        /// <summary>
+        /// This method removes a user from the members list of a board.
+        /// </summary>
+        /// <param name="email">The email of the user. Must be logged in</param>
+        /// <param name="boardID">The board's ID</param>
+        /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
+        public string LeaveBoard(string email, int boardID)
+        {
+            return sf.bs.LeaveBoard(email, boardID);
+        }
+
+        /// <summary>
+        /// This method assigns a task to a user
+        /// </summary>
+        /// <param name="email">Email of the user. Must be logged in</param>
+        /// <param name="boardName">The name of the board</param>
+        /// <param name="columnOrdinal">The column number. The first column is 0, the number increases by 1 for each column</param>
+        /// <param name="taskID">The task to be updated identified a task ID</param>        
+        /// <param name="emailAssignee">Email of the asignee user</param>
+        /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
+        public string AssignTask(string email, string boardName, int columnOrdinal, int taskID, string emailAssignee)
+        {
+            return sf.ts.AssignTask(email, boardName, columnOrdinal, taskID, emailAssignee);
+        }
+
+        /// <summary>
+        /// This method returns a board's name
+        /// </summary>
+        /// <param name="boardId">The board's ID</param>
+        /// <returns>A response with the board's name, unless an error occurs (see <see cref="GradingService"/>)</returns>
+        public string GetBoardName(int boardId)
+        {
+            return sf.bs.GetBoardName(boardId);
+        }
+
+        /// <summary>
+        /// This method transfers a board ownership.
+        /// </summary>
+        /// <param name="currentOwnerEmail">Email of the current owner. Must be logged in</param>
+        /// <param name="newOwnerEmail">Email of the new owner</param>
+        /// <param name="boardName">The name of the board</param>
+        /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
+        public string TransferOwnership(string currentOwnerEmail, string newOwnerEmail, string boardName)
+        {
+            return sf.bs.TransferOwnership(currentOwnerEmail, newOwnerEmail, boardName);
+        }
+
+        ///<summary>This method loads all persisted data.
+        ///<para>
+        ///<b>IMPORTANT:</b> When starting the system via the GradingService - do not load the data automatically, only through this method. 
+        ///In some cases we will call LoadData when the program starts and in other cases we will call DeleteData. Make sure you support both options.
+        ///</para>
+        /// </summary>
+        /// <returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
+        public string LoadData()
+        {
+            return sf.LoadData();
+        }
+
+        ///<summary>This method deletes all persisted data.
+        ///<para>
+        ///<b>IMPORTANT:</b> 
+        ///In some cases we will call LoadData when the program starts and in other cases we will call DeleteData. Make sure you support both options.
+        ///</para>
+        /// </summary>
+        ///<returns>An empty response, unless an error occurs (see <see cref="GradingService"/>)</returns>
+        public string DeleteData()
+        {
+            return sf.DeleteData();
         }
     }
 }

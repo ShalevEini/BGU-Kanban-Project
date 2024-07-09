@@ -11,12 +11,13 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
 {
     public class UserService
     {
-        private static readonly ILog log = LogManager.GetLogger(typeof(UserService));
+        internal readonly ILog log;
         internal UserFacade _userFacade;
 
         public UserService()
         {
             _userFacade = new UserFacade();
+            log = LogManager.GetLogger(System.Reflection.MethodBase.GetCurrentMethod().DeclaringType);
         }
 
         /// <summary>
@@ -99,6 +100,50 @@ namespace IntroSE.Kanban.Backend.ServiceLayer
             catch (Exception ex)
             {
                 log.Error($"Failed to change password: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        ///<summary>Deletes all persisted data.
+        ///<para>
+        ///<b>IMPORTANT:</b> 
+        ///In some cases we will call LoadData when the program starts and in other cases we will call DeleteData. Make sure you support both options.
+        ///</para>
+        /// </summary>
+        /// <returns>A JSON string representing the response. If successful, returns an empty response which indicating success; otherwise, returns an error message.</returns>
+        public string DeleteData()
+        {
+            try
+            {
+                _userFacade.DeleteData();
+                log.Info($"Data has deleted successfuly");
+                return JsonSerializer.Serialize(new Response());
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to delete data: {ex.Message}");
+                return JsonSerializer.Serialize(new Response(ex.Message));
+            }
+        }
+
+        ///<summary>Loads all persisted data.
+        ///<para>
+        ///<b>IMPORTANT:</b> When starting the system via the GradingService - do not load the data automatically, only through this method. 
+        ///In some cases we will call LoadData when the program starts and in other cases we will call DeleteData. Make sure you support both options.
+        ///</para>
+        /// </summary>
+        /// <returns>A JSON string representing the response. If successful, returns an empty response which indicating success; otherwise, returns an error message.</returns>
+        public string LoadData()
+        {
+            try
+            {
+                _userFacade.LoadData();
+                log.Info($"Data has been loaded successfuly");
+                return JsonSerializer.Serialize(new Response());
+            }
+            catch (Exception ex)
+            {
+                log.Error($"Failed to load data: {ex.Message}");
                 return JsonSerializer.Serialize(new Response(ex.Message));
             }
         }
